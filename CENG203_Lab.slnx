@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CENG203_Lab.vcxproj" Id="085ea99b-f5bd-4faf-975f-37273fe14bb9" />
+</Solution>
