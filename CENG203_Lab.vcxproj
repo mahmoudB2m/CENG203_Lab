@@ -140,11 +140,15 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="Labs\Week04.cpp" />
+    <ClCompile Include="Labs\Week06.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="Queue\CircularQueue.cpp" />
     <ClCompile Include="Queue\Queue.cpp" />
     <ClCompile Include="Stack\ArrayStack.cpp" />
     <ClCompile Include="Stack\Stack.cpp" />
+    <ClCompile Include="Tree\BST.cpp" />
+    <ClCompile Include="Tree\ExpressionTree.cpp" />
+    <ClCompile Include="Tree\TreeUtils.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Labs\Labs.h" />
@@ -153,6 +157,10 @@
     <ClInclude Include="Queue\Queue.h" />
     <ClInclude Include="Stack\ArrayStack.h" />
     <ClInclude Include="Stack\Stack.h" />
+    <ClInclude Include="Tree\BST.h" />
+    <ClInclude Include="Tree\ExpressionTree.h" />
+    <ClInclude Include="Tree\TreeNode.h" />
+    <ClInclude Include="Tree\TreeUtils.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

@@ -8,12 +8,14 @@ int main()
     do {
         cout << "\n===== CENG203 Data Structures Lab =====" << endl;
         cout << " 4. Week 4 - Stacks and queues" << endl;
+        cout << " 6. Week 6 - Trees and BSTs" << endl;
         cout << " 0. Exit" << endl;
         cout << "Your choice: ";
         cin >> choice;
 
         switch (choice) {
         case 4:  runWeek04(); break;
+        case 6:  runWeek06(); break;
         case 0:  cout << "Bye!" << endl; break;
         default: cout << "Invalid choice!" << endl;
         }
